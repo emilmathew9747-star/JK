@@ -319,4 +319,6 @@ async def entrypoint(ctx: JobContext) -> None:
 
 
 if __name__ == "__main__":
-    cli.run_app(WorkerOptions(entrypoint_fnc=entrypoint))
+    token_port = int(os.getenv("PORT") or os.getenv("TOKEN_SERVER_PORT") or "8080")
+    agent_port = int(os.getenv("AGENT_PORT") or (8081 if token_port != 8081 else 8082))
+    cli.run_app(WorkerOptions(entrypoint_fnc=entrypoint, port=agent_port))
