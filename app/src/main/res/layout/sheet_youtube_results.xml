@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_card"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvYouTubeHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="YouTube Search Results"
+        android:textColor="@color/primary_cyan"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"
+        android:text="Tap any video to open in YouTube, or say 'Hey Kall, play this YouTube video'."
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvYouTubeVideos"
+        android:layout_width="match_parent"
+        android:layout_height="320dp" />
+
+</LinearLayout>

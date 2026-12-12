@@ -1,0 +1,6 @@
+{
+  "name": "KALL",
+  "description": "KALL voice assistant with live Gemini and Grok voice sessions, hands-free wake-word mode, memory vault, and device automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

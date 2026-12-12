@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer glowing cyber ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.2"
+        android:pathData="M54,22 A32,32 0 1,1 53.9,22 Z" />
+    <!-- Inner segmented tech ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2"
+        android:pathData="M54,30 A24,24 0 1,1 30,54" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#7C3AED"
+        android:strokeWidth="2"
+        android:pathData="M54,78 A24,24 0 0,1 30,54" />
+    <!-- Core AI orb -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,54m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0" />
+    <!-- Stylized K mark inside orb -->
+    <path
+        android:fillColor="#060B18"
+        android:pathData="M48,45 L51.2,45 L51.2,52.8 L58.2,45 L62,45 L54.5,53.5 L62.4,63 L58.4,63 L51.2,54.3 L51.2,63 L48,63 Z" />
+</vector>
